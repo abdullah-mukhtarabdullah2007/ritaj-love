@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>عبدالله ❤️ ريتاج</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  font-family: Tahoma, Arial, sans-serif;
+  background: linear-gradient(145deg, #210f2d, #713b62, #29152f);
+  color: white;
+}
+
+.card {
+  width: 100%;
+  max-width: 430px;
+  padding: 35px 23px;
+  text-align: center;
+  border-radius: 28px;
+  background: rgba(255,255,255,0.10);
+  border: 1px solid rgba(255,255,255,0.2);
+  box-shadow: 0 15px 45px #0005;
+}
+
+h1 {
+  color: #ffb5d0;
+  font-size: 43px;
+  margin: 0;
+}
+
+.subtitle {
+  color: #ffe0eb;
+  font-size: 17px;
+}
+
+.heart {
+  font-size: 75px;
+  color: #ff548e;
+  animation: heartbeat 1s infinite;
+  margin: 20px;
+}
+
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+.counter {
+  font-size: 43px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.date {
+  color: #f6cbdc;
+  font-size: 14px;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #ffffff40;
+  margin: 28px 0;
+}
+
+h2 {
+  color: #ffb5d0;
+}
+
+.message {
+  font-size: 20px;
+  line-height: 2;
+  color: white;
+}
+
+.signature {
+  color: #ffb5d0;
+  font-size: 20px;
+  margin-top: 25px;
+}
+
+.footer {
+  color: #eac9d9;
+  font-size: 12px;
+  margin-top: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+  <h1>ريتاج ❤️</h1>
+
+  <p class="subtitle">
+    أنتِ أجمل حكاية في حياتي
+  </p>
+
+  <div class="heart">♥</div>
+
+  <div class="counter" id="days">0</div>
+
+  <p class="date">
+    يومًا من تاريخ 18 يوليو 2025
+  </p>
+
+  <hr>
+
+  <h2>رسالة إلى ريتاج 💌</h2>
+
+  <p class="message">
+    عبدالله يحبك ويموت فيكِ وفي عيونك،
+    وأنتِ أهم شيء عنده،
+    وأجمل نعمة في حياته يا ريتاج. ❤️
+  </p>
+
+  <div class="signature">
+    عبدالله ❤️ ريتاج
+  </div>
+
+  <div class="footer">
+    حكايتنا بدأت في 18 يوليو 2025
+  </div>
+
+</div>
+
+<script>
+const start = new Date(2025, 6, 18);
+const today = new Date();
+
+today.setHours(0, 0, 0, 0);
+
+const days = Math.floor(
+  (today - start) / (1000 * 60 * 60 * 24)
+);
+
+document.getElementById("days").textContent =
+  days.toLocaleString("ar");
+</script>
+
+</body>
+</html>
+
